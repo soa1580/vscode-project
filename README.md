@@ -1,3 +1,2 @@
-# VS Code Project
-
-This repository is created for learning Git and Github.
+# Collaboration
+This section was added for collaborative development.
